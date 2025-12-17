@@ -1,0 +1,1 @@
+Haskell is a purely functional programming language. Strong typing makes software safer and more reliable. Computers help humans solve complex problems quickly. This textbook explains recursion, types, and monads.
